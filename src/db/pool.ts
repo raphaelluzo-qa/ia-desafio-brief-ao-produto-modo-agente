@@ -1,0 +1,29 @@
+import pg from 'pg';
+import { config } from '../shared/config.js';
+
+const { Pool } = pg;
+
+export const pool = new Pool({
+  connectionString: config.databaseUrl,
+  max: 35,
+});
+
+export function isPoolClosing(): boolean {
+  const internalPool = pool as unknown as { ending?: boolean; ended?: boolean };
+  return Boolean(internalPool.ending || internalPool.ended);
+}
+
+export async function withTransaction<T>(fn: (client: pg.PoolClient) => Promise<T>): Promise<T> {
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+    const result = await fn(client);
+    await client.query('COMMIT');
+    return result;
+  } catch (err) {
+    await client.query('ROLLBACK');
+    throw err;
+  } finally {
+    client.release();
+  }
+}

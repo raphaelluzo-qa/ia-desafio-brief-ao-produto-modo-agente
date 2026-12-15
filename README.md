@@ -157,24 +157,3 @@ Rotas de organizador exigem sessão com papel `organizer` e filtram pelo `organi
 | F04 — Check-in | [spec](./docs/features/F04-checkin/spec.md) | [plano](./docs/features/F04-checkin/plan.md) | [contrato](./docs/features/F04-checkin/contract.md) | [eval-01](./docs/features/F04-checkin/reports/eval-01.md) |
 | F05 — Cancelamento e estorno | [spec](./docs/features/F05-cancellation-refunds/spec.md) | [plano](./docs/features/F05-cancellation-refunds/plan.md) | [contrato](./docs/features/F05-cancellation-refunds/contract.md) | [eval-01](./docs/features/F05-cancellation-refunds/reports/eval-01.md) |
 | F06 — Painel | [spec](./docs/features/F06-event-dashboard/spec.md) | [plano](./docs/features/F06-event-dashboard/plan.md) | [contrato](./docs/features/F06-event-dashboard/contract.md) | [eval-01](./docs/features/F06-event-dashboard/reports/eval-01.md) |
-
-## Primeiro pull request e histórico de entrega
-
-- [PR #1 — entrega inicial do MVP Catraca](https://github.com/raphaelluzo-qa/ia-desafio-brief-ao-produto-modo-agente/pull/1): integra `F01` a `F06` em um único commit de entrega contra `main`.
-- A `main` recebe apenas um commit-base técnico antes do PR, necessário para que o GitHub tenha uma branch de destino em um repositório inicialmente vazio.
-- Os relatórios existentes citam commits de um histórico anterior que não pertence a este repositório. Novas avaliações devem registrar os commits reais de `main` em arquivos novos, sem editar relatórios já versionados.
-- Esta entrega inicial não comprova uma wave paralela por PRs; essa exigência precisa de PRs e branches separados para `F04` e `F05` em uma reexecução do fluxo.
-
-## Limites do MVP
-
-Não fazem parte do escopo:
-
-- deploy ou infraestrutura externa;
-- gateway real, e-mail ou notificações;
-- aplicativo mobile;
-- cadastro de organizador pelo produto;
-- compra de mais de um ingresso por transação;
-- mapa de assentos, transferência ou cancelamento individual de ingresso;
-- atualização em tempo real por WebSocket/SSE.
-
-O gateway simulado usa timers no processo. A recuperação pós-reinício de compras `pending` que ainda não receberam a resposta não faz parte do fluxo exigido pelo desafio.

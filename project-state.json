@@ -1,0 +1,61 @@
+{
+  "project": "Catraca",
+  "updatedAt": "2026-11-28T08:25:00-03:00",
+  "waves": {
+    "wave1": ["F01"],
+    "wave2": ["F02"],
+    "wave3": ["F03"],
+    "wave4_parallel": ["F04", "F05"],
+    "wave5": ["F06"]
+  },
+  "features": {
+    "F01": {
+      "id": "F01",
+      "slug": "F01-auth-access",
+      "name": "Autenticação, Contas e Controle de Acesso",
+      "wave": 1,
+      "status": "completed",
+      "latestEvaluationReport": "docs/features/F01-auth-access/reports/eval-01.md"
+    },
+    "F02": {
+      "id": "F02",
+      "slug": "F02-events-showcase",
+      "name": "Ciclo de Vida de Eventos e Vitrine Pública",
+      "wave": 2,
+      "status": "completed",
+      "latestEvaluationReport": "docs/features/F02-events-showcase/reports/eval-01.md"
+    },
+    "F03": {
+      "id": "F03",
+      "slug": "F03-purchases-gateway",
+      "name": "Compra de Ingressos, Lotação Concorrente, Gateway Simulado e API de Parceiros",
+      "wave": 3,
+      "status": "completed",
+      "latestEvaluationReport": "docs/features/F03-purchases-gateway/reports/eval-01.md"
+    },
+    "F04": {
+      "id": "F04",
+      "slug": "F04-checkin",
+      "name": "Operação de Check-in do Evento",
+      "wave": 4,
+      "status": "completed",
+      "latestEvaluationReport": "docs/features/F04-checkin/reports/eval-01.md"
+    },
+    "F05": {
+      "id": "F05",
+      "slug": "F05-cancellation-refunds",
+      "name": "Cancelamento Irreversível e Estorno Assíncrono",
+      "wave": 4,
+      "status": "completed",
+      "latestEvaluationReport": "docs/features/F05-cancellation-refunds/reports/eval-01.md"
+    },
+    "F06": {
+      "id": "F06",
+      "slug": "F06-event-dashboard",
+      "name": "Painel Operacional e Financeiro do Evento",
+      "wave": 5,
+      "status": "completed",
+      "latestEvaluationReport": "docs/features/F06-event-dashboard/reports/eval-01.md"
+    }
+  }
+}
